@@ -1,5 +1,7 @@
 # TeslaPy
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#ev-and-energy`. Dutch and English are welcome.
+
 A Python implementation based on [unofficial documentation](https://tesla-api.timdorr.com/) of the client side interface to the Tesla Motors Owner API, which provides functionality to monitor and control Tesla vehicles remotely.
 
 ## Overview
